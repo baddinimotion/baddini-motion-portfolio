@@ -1,7 +1,7 @@
-import { localize, translate } from './language.js?v=about-heading';
-import './hero.js?v=about-intro';
+import { localize, translate } from './language.js?v=home-copy';
+import './hero.js?v=home-copy';
 import './music.js?v=autoplay';
-import { loadProjects, assetPath } from './projects.js?v=gif-covers';
+import { loadProjects, assetPath } from './projects.js?v=home-copy';
 
 const menu = document.getElementById('site-menu');
 const reel = document.getElementById('showreel');
