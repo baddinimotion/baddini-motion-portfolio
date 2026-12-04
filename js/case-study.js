@@ -1,4 +1,4 @@
-import { localize, translate } from './language.js?v=home-copy';
+import { localize, translate } from './language.js?v=work-title';
 import { loadProjects, assetPath, escapeHtml as html } from './projects.js?v=home-copy';
 
 const root = document.getElementById('case');

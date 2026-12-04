@@ -1,4 +1,4 @@
-import { localize, translate } from './language.js?v=home-copy';
+import { localize, translate } from './language.js?v=work-title';
 import './hero.js?v=home-copy';
 import './music.js?v=autoplay';
 import { loadProjects, assetPath } from './projects.js?v=home-copy';

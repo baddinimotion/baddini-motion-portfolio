@@ -1,4 +1,4 @@
-import { translate } from './language.js?v=home-copy';
+import { translate } from './language.js?v=work-title';
 
 const hero = document.getElementById('home');
 

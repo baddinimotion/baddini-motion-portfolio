@@ -96,7 +96,7 @@ const entries = [
   ['Atuação', 'Collaborations'],
   ['Agências, artistas, marcas e criadores', 'Agencies, artists, brands and creators'],
   ['Ferramentas e práticas', 'Tools and practices'],
-  ['Projetos selecionados', 'Selected work'],
+  ['Projetos selecionados', 'Work'],
   ['Todos', 'All'],
   ['Geral', 'General'],
   ['Filtrar trabalhos por categoria', 'Filter work by category'],
