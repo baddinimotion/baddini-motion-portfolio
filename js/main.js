@@ -95,22 +95,6 @@ if (reel && video) {
 }
 
 const list = document.getElementById('projects');
-const touchProjectPreview = matchMedia('(hover: none) and (pointer: coarse)');
-
-list?.addEventListener('click', (event) => {
-  if (!touchProjectPreview.matches || event.detail === 0 || event.defaultPrevented ||
-      event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-
-  const row = event.target.closest('.project-row');
-  if (!row) return;
-  const item = row.parentElement;
-  if (item.hasAttribute('data-preview-open')) return;
-
-  event.preventDefault();
-  list.querySelector('[data-preview-open]')?.removeAttribute('data-preview-open');
-  item.setAttribute('data-preview-open', '');
-});
-
 function makeText(tag, className, value) {
   const element = document.createElement(tag);
   element.className = className;
@@ -124,30 +108,25 @@ async function renderWork() {
   try {
     const projects = await loadProjects();
     if (!projects.length) throw new Error('Lista vazia');
-    const rows = projects.map((project, index) => {
+    const rows = projects.map((project) => {
       const item = document.createElement('li');
       item.dataset.category = project.category || 'Geral';
-      const row = document.createElement('a');
-      row.className = 'project-row';
-      row.href = './case-study.html?id=' + encodeURIComponent(project.id);
-      const indexLabel = makeText('span', 'mono', String(index + 1).padStart(2, '0'));
-      const arrow = makeText('span', 'arrow', '↗');
-      indexLabel.setAttribute('aria-hidden', 'true');
-      arrow.setAttribute('aria-hidden', 'true');
-      row.append(indexLabel, makeText('h3', '', project.title),
-        makeText('span', 'project-category mono', item.dataset.category),
-        makeText('span', 'project-year mono', project.year || ''), arrow);
-      const preview = document.createElement('div');
-      preview.className = 'project-preview';
-      preview.setAttribute('aria-hidden', 'true');
-      const frame = document.createElement('div');
+      const card = document.createElement('a');
+      card.className = 'project-card';
+      card.href = './case-study.html?id=' + encodeURIComponent(project.id);
       const image = document.createElement('img');
       image.src = assetPath(project.cover || 'images/brand/Baddini_Avatar_1080x1080.png');
       image.alt = '';
       image.loading = 'lazy';
-      frame.append(image);
-      preview.append(frame);
-      item.append(row, preview);
+      image.width = 640;
+      image.height = 360;
+      const overlay = document.createElement('div');
+      overlay.className = 'project-card-overlay';
+      const arrow = makeText('span', 'project-card-arrow', '↗');
+      arrow.setAttribute('aria-hidden', 'true');
+      overlay.append(makeText('h3', '', project.title), arrow);
+      card.append(image, overlay);
+      item.append(card);
       return item;
     });
     list.replaceChildren(...rows);
