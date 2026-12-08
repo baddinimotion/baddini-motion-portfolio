@@ -1,7 +1,7 @@
 import { localize, translate } from './language.js?v=vmb12';
 import './hero.js?v=vmb12';
 import './music.js?v=autoplay';
-import { loadProjects, assetPath } from './projects.js?v=vmb12';
+import { loadProjects, assetPath } from './projects.js?v=vmb12-cards';
 
 const menu = document.getElementById('site-menu');
 const reel = document.getElementById('showreel');

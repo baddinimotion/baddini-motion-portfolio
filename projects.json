@@ -1042,18 +1042,6 @@
           },
           {
             "type": "image",
-            "src": "images/projects/carrosseis-vmb12/campeoes-02.jpg",
-            "alt": "Campeões — 2",
-            "orientation": "portrait"
-          },
-          {
-            "type": "image",
-            "src": "images/projects/carrosseis-vmb12/campeoes-03.jpg",
-            "alt": "Campeões — 3",
-            "orientation": "portrait"
-          },
-          {
-            "type": "image",
             "src": "images/projects/carrosseis-vmb12/campeoes-04.jpg",
             "alt": "Campeões — 4",
             "orientation": "portrait"

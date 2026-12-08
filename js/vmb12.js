@@ -1,4 +1,4 @@
-import { assetPath, escapeHtml as html } from './projects.js?v=vmb12';
+import { assetPath, escapeHtml as html } from './projects.js?v=vmb12-cards';
 
 function carouselImage(name, alt, className = '') {
   const src = assetPath('images/projects/carrosseis-vmb12/' + name + '.jpg');
@@ -29,7 +29,7 @@ export function renderVmb12(project) {
         <p>${html(project.description)}</p>
         <dl class="vmb-stats">
           <div><dt>5</dt><dd>Séries</dd></div>
-          <div><dt>40</dt><dd>Cards</dd></div>
+          <div><dt>38</dt><dd>Cards</dd></div>
           <div><dt>2</dt><dd>Identidades</dd></div>
         </dl>
       </div>

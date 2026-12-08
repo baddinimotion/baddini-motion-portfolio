@@ -1,6 +1,6 @@
-import { renderVmb12 } from './vmb12.js?v=vmb12';
+import { renderVmb12 } from './vmb12.js?v=vmb12-cards';
 import { localize, translate } from './language.js?v=vmb12';
-import { loadProjects, assetPath, escapeHtml as html } from './projects.js?v=vmb12';
+import { loadProjects, assetPath, escapeHtml as html } from './projects.js?v=vmb12-cards';
 
 const root = document.getElementById('case');
 const projectId = new URLSearchParams(location.search).get('id') || 'weirdo';
