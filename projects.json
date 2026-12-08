@@ -908,5 +908,300 @@
     "external": false,
     "manual": true,
     "layout": "monify"
+  },
+  {
+    "id": "carrosseis-vmb12",
+    "title": "Carrosséis VMB12",
+    "category": "Designer Gráfico",
+    "year": "2026",
+    "client": "Volta ao Mundo Bambas 12 (VMB12)",
+    "role": "Direção de arte, design de layout e motion",
+    "tools": "Photoshop + ExtendScript",
+    "description": "Direção de arte, design e automação dos carrosséis do Volta ao Mundo Bambas 12 e do Campeonato Pan-Americano de Capoeira.",
+    "cover": "images/projects/carrosseis-vmb12/dados-01.jpg",
+    "manual": true,
+    "layout": "vmb12",
+    "modules": [
+      {
+        "type": "gallery",
+        "uniform": true,
+        "title": "VMB12 em números",
+        "text": "Os números do evento viraram o design: dados gigantes, hierarquia clara e leitura rápida para quem só passa o dedo.",
+        "items": [
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/dados-01.jpg",
+            "alt": "VMB12 em números — 1",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/dados-02.jpg",
+            "alt": "VMB12 em números — 2",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/dados-03.jpg",
+            "alt": "VMB12 em números — 3",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/dados-04.jpg",
+            "alt": "VMB12 em números — 4",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/dados-05.jpg",
+            "alt": "VMB12 em números — 5",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/dados-06.jpg",
+            "alt": "VMB12 em números — 6",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/dados-07.jpg",
+            "alt": "VMB12 em números — 7",
+            "orientation": "portrait"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "uniform": true,
+        "title": "Melhores momentos",
+        "text": "Fotografia como protagonista. Tratamento de cor unificado no KV vermelho e tipografia condensada cortando o quadro.",
+        "items": [
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/melhores-01.jpg",
+            "alt": "Melhores momentos — 1",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/melhores-02.jpg",
+            "alt": "Melhores momentos — 2",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/melhores-03.jpg",
+            "alt": "Melhores momentos — 3",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/melhores-04.jpg",
+            "alt": "Melhores momentos — 4",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/melhores-05.jpg",
+            "alt": "Melhores momentos — 5",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/melhores-06.jpg",
+            "alt": "Melhores momentos — 6",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/melhores-07.jpg",
+            "alt": "Melhores momentos — 7",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/melhores-08.jpg",
+            "alt": "Melhores momentos — 8",
+            "orientation": "portrait"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "uniform": true,
+        "title": "Campeões & cinturão",
+        "text": "Um card de herói para cada campeão: recorte, duotone de marca e nome em destaque. O mesmo template repetido vira coleção no feed.",
+        "items": [
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/campeoes-01.jpg",
+            "alt": "Campeões — 1",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/campeoes-02.jpg",
+            "alt": "Campeões — 2",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/campeoes-03.jpg",
+            "alt": "Campeões — 3",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/campeoes-04.jpg",
+            "alt": "Campeões — 4",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/campeoes-05.jpg",
+            "alt": "Campeões — 5",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/campeoes-06.jpg",
+            "alt": "Campeões — 6",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/cinturao-01.jpg",
+            "alt": "Cinturão — 1",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/cinturao-02.jpg",
+            "alt": "Cinturão — 2",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/cinturao-03.jpg",
+            "alt": "Cinturão — 3",
+            "orientation": "portrait"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "uniform": true,
+        "title": "Imagens com música",
+        "text": "Duotone, notas musicais e fotos reais da roda. Carrossel montado por script no Photoshop a partir das bases do KV.",
+        "items": [
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/musica-01.jpg",
+            "alt": "Imagens com música — 1",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/musica-02.jpg",
+            "alt": "Imagens com música — 2",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/musica-03.jpg",
+            "alt": "Imagens com música — 3",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/musica-04.jpg",
+            "alt": "Imagens com música — 4",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/musica-05.jpg",
+            "alt": "Imagens com música — 5",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/musica-06.jpg",
+            "alt": "Imagens com música — 6",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/musica-07.jpg",
+            "alt": "Imagens com música — 7",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/musica-08.jpg",
+            "alt": "Imagens com música — 8",
+            "orientation": "portrait"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "uniform": true,
+        "title": "Pan-Americano Lima",
+        "text": "Uma identidade nova (azul, amarelo e vermelho) para o Campeonato Pan-Americano de Capoeira: mapa, dados e narrativa slide a slide.",
+        "items": [
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/pan-01.jpg",
+            "alt": "Pan-Americano Lima — 1",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/pan-02.jpg",
+            "alt": "Pan-Americano Lima — 2",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/pan-03.jpg",
+            "alt": "Pan-Americano Lima — 3",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/pan-04.jpg",
+            "alt": "Pan-Americano Lima — 4",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/pan-05.jpg",
+            "alt": "Pan-Americano Lima — 5",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/pan-06.jpg",
+            "alt": "Pan-Americano Lima — 6",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/pan-07.jpg",
+            "alt": "Pan-Americano Lima — 7",
+            "orientation": "portrait"
+          },
+          {
+            "type": "image",
+            "src": "images/projects/carrosseis-vmb12/pan-08.jpg",
+            "alt": "Pan-Americano Lima — 8",
+            "orientation": "portrait"
+          }
+        ]
+      }
+    ]
   }
 ]

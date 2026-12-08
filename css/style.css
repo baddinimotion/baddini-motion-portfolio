@@ -131,7 +131,7 @@ em { color: var(--red); font-style: normal; }
 #work { border-top: var(--stroke); }
 .filters { display: flex; gap: .45rem; flex-wrap: wrap; margin: 1.35rem 0 .85rem; }
 .filters button { background: transparent; border: var(--stroke); padding: .36rem .65rem; }
-.filters button[aria-pressed="true"] { background: var(--ink); color: var(--white); }
+.filters button[aria-selected="true"] { background: var(--ink); color: var(--white); }
 .projects {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -438,7 +438,7 @@ dialog::backdrop { background: #0d0d0de0; }
 .dark-sections #work { border-color: #ffffff40; }
 .dark-sections .reel-button { box-shadow: none; }
 .dark-sections .filters button { border-color: #aaa; color: var(--white); }
-.dark-sections .filters button[aria-pressed="true"] { background: var(--paper); color: var(--ink); }
+.dark-sections .filters button[aria-selected="true"] { background: var(--paper); color: var(--ink); }
 #about { padding-bottom: clamp(2rem, 5vw, 4.5rem); }
 #work { padding-top: clamp(2rem, 5vw, 4.5rem); }
 #work h2 { font-size: clamp(2.35rem, 5vw, 4.8rem); margin-bottom: 1.5rem; }
@@ -682,3 +682,43 @@ html[lang="en"] .weird-expressions-art img { transform: none; }
 :is(.is-monify, .is-batuque) .project-credits dd { margin: 0; }
 .is-batuque .gallery--uniform img { height: auto; }
 .is-batuque .project-gallery { align-items: start; }
+
+/* VMB12 case study, using the portfolio typography and colors. */
+.case-main.is-vmb12 { padding-top: var(--header); }
+.vmb-hero { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 3rem; padding-block: clamp(3rem, 7vw, 7rem); overflow: hidden; }
+.vmb-hero h1 { font-size: clamp(4rem, 9vw, 10rem); margin-block: 1.25rem 2rem; overflow-wrap: anywhere; }
+.vmb-hero h1 span, .vmb-hero h1 em { display: block; }
+.vmb-hero h1 em { width: fit-content; padding: .08em .16em 0; margin-top: .12em; color: var(--paper); background: var(--red); }
+.vmb-hero-copy > p:not(.mono) { max-width: 40ch; }
+.vmb-stats { display: flex; gap: clamp(1rem, 4vw, 4rem); margin: 2rem 0 0; }
+.vmb-stats dt { font: 400 clamp(3rem, 6vw, 6rem)/1 var(--display); color: var(--red); }
+.vmb-stats dd { margin: .25rem 0 0; font-family: var(--mono); font-size: .75rem; text-transform: uppercase; }
+.vmb-collage { position: relative; aspect-ratio: 1; }
+.vmb-collage img { position: absolute; width: 46%; height: auto; box-shadow: 0 1rem 2rem #0004; }
+.vmb-art-data { left: 3%; top: 12%; transform: rotate(9deg); }
+.vmb-art-pan { right: 3%; top: 0; transform: rotate(-7deg); }
+.vmb-art-highlights { left: 28%; bottom: 0; }
+.vmb-overview { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 5rem); background: var(--ink); color: var(--paper); padding: clamp(1.5rem, 4vw, 4rem); }
+.vmb-overview h2 { font-size: clamp(2.5rem, 4vw, 4.5rem); line-height: 1; margin-bottom: 1.5rem; }
+.vmb-overview dl { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 0; }
+.vmb-overview dt { color: var(--red); margin-bottom: .5rem; }
+.vmb-overview dd { margin: 0; }
+.vmb-series { padding-block: clamp(2.5rem, 6vw, 6rem); border-bottom: var(--stroke); }
+.vmb-series header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1rem 2rem; margin-bottom: 2rem; }
+.vmb-series h2 { font-size: clamp(2.5rem, 5vw, 6rem); line-height: 1; }
+.vmb-series header > p:not(.mono) { width: 100%; max-width: 65ch; }
+.vmb-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.5rem, 1.5vw, 1.5rem); }
+.vmb-cards img { width: 100%; height: auto; box-shadow: 0 .5rem 1.5rem #0002; }
+.vmb-series-pan { background: #0f1d52; color: var(--paper); padding-inline: clamp(1rem, 3vw, 3rem); }
+.vmb-closing { padding: clamp(2rem, 6vw, 6rem); background: var(--red); color: var(--paper); }
+.vmb-closing h2 { max-width: 12ch; font-size: clamp(3.5rem, 7vw, 8rem); }
+.vmb-closing .contact-link { color: var(--ink); }
+@media (max-width: 900px) {
+  .vmb-hero, .vmb-overview { grid-template-columns: minmax(0, 1fr); }
+  .vmb-hero h1 { font-size: clamp(4rem, 15vw, 9rem); }
+  .vmb-collage { width: min(100%, 35rem); margin-inline: auto; }
+  .vmb-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .vmb-overview dl { grid-template-columns: minmax(0, 1fr); }
+}

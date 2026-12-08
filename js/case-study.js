@@ -1,5 +1,6 @@
-import { localize, translate } from './language.js?v=work-title';
-import { loadProjects, assetPath, escapeHtml as html } from './projects.js?v=home-copy';
+import { renderVmb12 } from './vmb12.js?v=vmb12';
+import { localize, translate } from './language.js?v=vmb12';
+import { loadProjects, assetPath, escapeHtml as html } from './projects.js?v=vmb12';
 
 const root = document.getElementById('case');
 const projectId = new URLSearchParams(location.search).get('id') || 'weirdo';
@@ -113,6 +114,15 @@ function renderMascotProcess() {
 }
 
 function renderProject(project, next) {
+  if (project.layout === 'vmb12') {
+    root.classList.add('is-vmb12');
+    root.innerHTML = renderVmb12(project);
+    document.querySelector('.case-back').href = './index.html?work=graphic#work';
+    const updateTitle = () => { document.title = translate(project.title) + ' — BADDINI'; };
+    updateTitle();
+    document.addEventListener('baddini:language', updateTitle);
+    return;
+  }
   const { title, category, year, client, role, tools, description } = project;
   const isPodkisses = project.layout === 'podkisses';
   root.classList.toggle('is-podkisses', isPodkisses);

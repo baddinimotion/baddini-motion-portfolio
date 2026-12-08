@@ -1,7 +1,7 @@
-import { localize, translate } from './language.js?v=work-title';
-import './hero.js?v=home-copy';
+import { localize, translate } from './language.js?v=vmb12';
+import './hero.js?v=vmb12';
 import './music.js?v=autoplay';
-import { loadProjects, assetPath } from './projects.js?v=home-copy';
+import { loadProjects, assetPath } from './projects.js?v=vmb12';
 
 const menu = document.getElementById('site-menu');
 const reel = document.getElementById('showreel');
@@ -130,21 +130,36 @@ async function renderWork() {
       return item;
     });
     list.replaceChildren(...rows);
-    const categories = [...new Set(rows.map((item) => item.dataset.category))];
-    if (categories.length > 1) {
-      const buttons = ['Todos', ...categories].map((category, index) => {
-        const button = makeText('button', '', category);
-        button.type = 'button';
-        button.setAttribute('aria-pressed', String(index === 0));
-        button.addEventListener('click', () => {
-          list.querySelector('[data-preview-open]')?.removeAttribute('data-preview-open');
-          buttons.forEach((filter) => filter.setAttribute('aria-pressed', String(filter === button)));
-          rows.forEach((row) => { row.hidden = index > 0 && row.dataset.category !== category; });
-        });
-        return button;
+    const categories = ['Motion Design', 'Designer Gráfico'];
+    const buttons = categories.map((category, index) => {
+      const button = makeText('button', '', category);
+      button.type = 'button';
+      button.id = 'work-tab-' + index;
+      button.setAttribute('role', 'tab');
+      button.setAttribute('aria-controls', 'projects');
+      button.addEventListener('click', () => selectCategory(index));
+      return button;
+    });
+    function selectCategory(index) {
+      buttons.forEach((button, buttonIndex) => {
+        button.setAttribute('aria-selected', String(buttonIndex === index));
+        button.tabIndex = buttonIndex === index ? 0 : -1;
       });
-      filters.replaceChildren(...buttons);
+      rows.forEach((row) => { row.hidden = row.dataset.category !== categories[index]; });
+      list.setAttribute('aria-labelledby', buttons[index].id);
     }
+    filters.addEventListener('keydown', (event) => {
+      const index = buttons.indexOf(event.target);
+      if (index < 0) return;
+      const targets = { ArrowRight: (index + 1) % buttons.length, ArrowLeft: (index + buttons.length - 1) % buttons.length, Home: 0, End: buttons.length - 1 };
+      if (!(event.key in targets)) return;
+      event.preventDefault();
+      const next = targets[event.key];
+      selectCategory(next);
+      buttons[next].focus();
+    });
+    filters.replaceChildren(...buttons);
+    selectCategory(new URLSearchParams(location.search).get('work') === 'graphic' ? 1 : 0);
   } catch {
     const fallback = makeText('a', '', 'Ver trabalhos no Behance ↗');
     fallback.href = 'https://www.behance.net/brunobaddini';
